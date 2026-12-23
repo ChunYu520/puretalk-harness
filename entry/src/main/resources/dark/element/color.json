@@ -1,0 +1,48 @@
+{
+  "color": [
+    {
+      "name": "puretalk_page_bg",
+      "value": "#17191E"
+    },
+    {
+      "name": "puretalk_bar_glass",
+      "value": "#B817191E"
+    },
+    {
+      "name": "puretalk_card",
+      "value": "#24272F"
+    },
+    {
+      "name": "puretalk_text",
+      "value": "#F5F5F7"
+    },
+    {
+      "name": "puretalk_secondary",
+      "value": "#ADB7C8"
+    },
+    {
+      "name": "puretalk_action",
+      "value": "#4169D4"
+    },
+    {
+      "name": "puretalk_outline",
+      "value": "#363C49"
+    },
+    {
+      "name": "puretalk_selection",
+      "value": "#293754"
+    },
+    {
+      "name": "puretalk_control",
+      "value": "#2D323C"
+    },
+    {
+      "name": "puretalk_glass",
+      "value": "#F224272F"
+    },
+    {
+      "name": "puretalk_glass_edge",
+      "value": "#40FFFFFF"
+    }
+  ]
+}

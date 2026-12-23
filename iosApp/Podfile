@@ -1,0 +1,26 @@
+source 'https://cdn.cocoapods.org/'
+
+target 'iosApp' do
+  use_frameworks!
+  platform :ios, '14.1'
+  pod 'OpenKuiklyIOSRender' , '~> 2.24.0'
+  pod 'shared', :path => '../shared'
+  pod 'KuiklyWebviewIOS', :git => 'https://github.com/Kuikly-contrib/KuiklyWebview.git', :tag => '1.0.0'
+
+  pod 'SDWebImage'
+  # Kuikly iOS 不内置 SVG；UIImage / SDWebImage 都解不了。官方示例用 SVGKit 3.x。
+  pod 'SVGKit', :git => 'https://github.com/troZee/SVGKit.git', :branch => '3.x'
+  pod 'DshLibssh2', :podspec => 'Podspecs/DshLibssh2.podspec'
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      deployment = config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f
+      if deployment < 14.1
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '14.1'
+      end
+      config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'i386 x86_64'
+    end
+  end
+end

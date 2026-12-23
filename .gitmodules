@@ -1,0 +1,4 @@
+[submodule "PureTalk-Kernel"]
+	path = PureTalk-Kernel
+	url = https://github.com/ChunYu520/PureTalk-Kernel.git
+

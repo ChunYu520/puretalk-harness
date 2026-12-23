@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\YuKi520\\.ohos\\config\\default_PureTalk_Harness_pwbs-OjLHnM5kz6Klaeqe6ny-YdBWG41WNnchUMy9vw=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B1261F6399DBAAA97FB198DAD83149424CA95BE67F8685FC616C5DA4DCE9F8DD1C46A9C4458A2E9",
+          "profile": "C:\\Users\\YuKi520\\.ohos\\config\\default_PureTalk_Harness_pwbs-OjLHnM5kz6Klaeqe6ny-YdBWG41WNnchUMy9vw=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\YuKi520\\.ohos\\config\\default_PureTalk_Harness_pwbs-OjLHnM5kz6Klaeqe6ny-YdBWG41WNnchUMy9vw=.p12",
+          "storePassword": "0000001BA182B5C0E4EC6AB5FDCE2B5ABF2EC459C1843DF7E0A8D066E2E6C3809AFB3891F43D7D12DB8C61"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

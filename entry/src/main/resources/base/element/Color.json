@@ -1,0 +1,52 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#F6F7F9"
+    },
+    {
+      "name": "puretalk_page_bg",
+      "value": "#F6F7F9"
+    },
+    {
+      "name": "puretalk_bar_glass",
+      "value": "#B8F6F7F9"
+    },
+    {
+      "name": "puretalk_card",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "puretalk_text",
+      "value": "#111827"
+    },
+    {
+      "name": "puretalk_secondary",
+      "value": "#667085"
+    },
+    {
+      "name": "puretalk_action",
+      "value": "#2F56CC"
+    },
+    {
+      "name": "puretalk_outline",
+      "value": "#E1E5ED"
+    },
+    {
+      "name": "puretalk_selection",
+      "value": "#E7EEFF"
+    },
+    {
+      "name": "puretalk_control",
+      "value": "#EFF2F7"
+    },
+    {
+      "name": "puretalk_glass",
+      "value": "#F2FFFFFF"
+    },
+    {
+      "name": "puretalk_glass_edge",
+      "value": "#26000000"
+    }
+  ]
+}
